@@ -1,4 +1,4 @@
-/* ============================================================
+﻿/* ============================================================
    蜀韵成都 —— 全局样式表（现代简约 · 金色主题）
    文件说明：页面结构与样式分离，本文件负责全部样式
    ============================================================ */
@@ -6,17 +6,17 @@
 /* ---------- 一、CSS 变量与基础重置 ---------- */
 :root {
   /* 金色主题色板 */
-  --gold: #c9a227;              /* 主金色 */
-  --gold-light: #e8c55c;        /* 浅金色（悬停高亮） */
-  --gold-deep: #a07f1d;         /* 深金色（文字强调） */
-  --gold-bg: #f8f3e6;           /* 金色浅底（分区背景） */
-  --dark: #2f2a24;              /* 深色正文 */
-  --gray: #6f675c;              /* 次级灰文字 */
-  --bg-light: #fbfaf6;          /* 页面浅色背景 */
-  --white: #ffffff;             /* 纯白 */
-  --header-h: 76px;             /* 页头高度 */
+  --gold: #c9a227;               /* 主金色 */
+  --gold-light: #e8c55c;         /* 浅金色（悬停高亮） */
+  --gold-deep: #a07f1d;          /* 深金色（文字强调） */
+  --gold-bg: #f8f3e6;            /* 金色浅底（分区背景） */
+  --dark: #2f2a24;               /* 深色正文 */
+  --gray: #6f675c;               /* 次级灰文字 */
+  --bg-light: #fbfaf6;           /* 页面浅色背景 */
+  --white: #ffffff;              /* 纯白 */
+  --header-h: 76px;              /* 页头高度 */
   --shadow: 0 8px 28px rgba(47, 42, 36, 0.1);  /* 通用阴影 */
-  --transition: 0.35s ease;     /* 统一切换动画时长 */
+  --transition: 0.35s ease;      /* 统一切换动画时长 */
   /* 字体栈：标题用衬线（宋体）系，正文用无衬线系 */
   --font-serif: "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", serif;
   --font-sans: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
@@ -25,7 +25,7 @@
 /* 基础重置：清除默认内外边距，统一盒模型 */
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }         /* 锚点跳转平滑滚动 */
+html { scroll-behavior: smooth; }          /* 锚点跳转平滑滚动 */
 
 body {
   font-family: var(--font-sans);
@@ -46,7 +46,7 @@ button { font-family: inherit; cursor: pointer; }
 
 /* ---------- 二、页头区域 ---------- */
 .header {
-  position: fixed;               /* 固定在视口顶部 */
+  position: fixed;                /* 固定在视口顶部 */
   top: 0; left: 0; right: 0;
   height: var(--header-h);
   z-index: 100;
@@ -63,7 +63,7 @@ button { font-family: inherit; cursor: pointer; }
   width: min(1200px, 92%);
   height: 100%;
   margin: 0 auto;
-  display: flex;                /* 左右布局 */
+  display: flex;                  /* 左右布局 */
   align-items: center;
   justify-content: space-between;
 }
@@ -80,7 +80,7 @@ button { font-family: inherit; cursor: pointer; }
 .nav-link {
   position: relative;
   display: inline-block;
-  padding: 27px 2px;             /* 上下留白，为下划线动画留出空间 */
+  padding: 27px 2px;              /* 上下留白，为下划线动画留出空间 */
   font-size: 16px;
   letter-spacing: 2px;
   color: rgba(255, 255, 255, 0.92);
@@ -116,7 +116,7 @@ button { font-family: inherit; cursor: pointer; }
 .banner {
   position: relative;
   width: 100%;
-  height: 100vh;                 /* 全屏高度 */
+  height: 100vh;                  /* 全屏高度 */
   overflow: hidden;
   /* 金色渐变兜底：图片加载失败时页面依然美观 */
   background: linear-gradient(135deg, #3d3119, #7a5c22 45%, #c9a227);
@@ -127,7 +127,7 @@ button { font-family: inherit; cursor: pointer; }
 .slide {
   position: absolute;
   inset: 0;
-  opacity: 0;                    /* 默认隐藏（淡入淡出切换） */
+  opacity: 0;                     /* 默认隐藏（淡入淡出切换） */
   visibility: hidden;
   transition: opacity 1.1s ease, visibility 1.1s;
 }
@@ -225,13 +225,13 @@ button { font-family: inherit; cursor: pointer; }
 .video-box video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #111; }
 
 /* ---------- 六、城市介绍区域 ---------- */
-.intro-section { background: var(--gold-bg); }     /* 金色浅底分区 */
+.intro-section { background: var(--gold-bg); }       /* 金色浅底分区 */
 .intro-wrap { max-width: 900px; }
 .intro-text p {
-  text-indent: 2em;                /* 首行缩进两字符 */
+  text-indent: 2em;              /* 首行缩进两字符 */
   font-size: 16.5px;
   color: #4a443b;
-  text-align: justify;             /* 两端对齐 */
+  text-align: justify;           /* 两端对齐 */
   margin-bottom: 1.2em;
 }
 
@@ -302,7 +302,7 @@ button { font-family: inherit; cursor: pointer; }
 
   .nav { position: fixed; top: var(--header-h); left: 0; right: 0; z-index: 99; }
   .nav-list {
-    display: none;                   /* 默认收起 */
+    display: none;               /* 默认收起 */
     flex-direction: column;
     background: var(--white);
     box-shadow: var(--shadow);
@@ -313,7 +313,7 @@ button { font-family: inherit; cursor: pointer; }
   .nav-link {
     display: block;
     padding: 14px 8%;
-    color: var(--dark);           /* 白色面板上使用深色文字 */
+    color: var(--dark);          /* 白色面板上使用深色文字 */
     border-bottom: 1px solid #f0ead8;
   }
   .nav-link::after { display: none; }     /* 移动端去掉下划线动画 */
@@ -322,9 +322,6 @@ button { font-family: inherit; cursor: pointer; }
   /* Banner 箭头在手机上适当缩小 */
   .banner-arrow { width: 42px; height: 42px; font-size: 18px; }
   .banner-prev { left: 14px; }
-
-  
   .banner-next { right: 14px; }
   .slide-title { letter-spacing: 3px; }
 }
-
